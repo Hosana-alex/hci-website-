@@ -4,17 +4,18 @@
 
 :root {
   /* Colors */
-  --color-primary-dark: #1a1f3a; /* Deep Navy - darkest elements */
-  --color-primary: #2d4059; /* Navy Blue - main color */
-  --color-accent: #ea5455; /* Coral Red - CTAs & highlights */
-  --color-light: #e8eaf0; /* Cool Gray - backgrounds */
+  --color-primary-dark: #2c2c2c; /* Charcoal */
+  --color-primary: #4a4a4a; /* Dark Gray */
+  --color-accent: #d35d3f; /* Terracotta - CTAs */
+  --color-secondary: #e8a87c; /* Peach - highlights */
+  --color-light: #faf8f6; /* Warm Off-white */
   --color-white: #ffffff;
   --color-black: #1a1a1a;
 
   /* Legacy naming (for compatibility) */
-  --color-gunmetal: #1a1f3a; /* Maps to primary-dark */
-  --color-gray: #2d4059; /* Maps to primary */
-  --color-platinum: #e8eaf0; /* Maps to light */
+  --color-gunmetal: #2c2c2c;
+  --color-gray: #4a4a4a;
+  --color-platinum: #faf8f6;
 
   /* Gradients */
   --gradient-primary: linear-gradient(
@@ -24,8 +25,8 @@
   );
   --gradient-subtle: linear-gradient(
     180deg,
-    rgba(232, 234, 240, 0.1) 0%,
-    rgba(232, 234, 240, 0.05) 100%
+    rgba(250, 248, 246, 0.1) 0%,
+    rgba(250, 248, 246, 0.05) 100%
   );
 
   /* Typography */
@@ -51,9 +52,9 @@
   --transition-slow: 0.5s ease;
 
   /* Shadows */
-  --shadow-sm: 0 2px 8px rgba(26, 31, 58, 0.08);
-  --shadow-md: 0 4px 16px rgba(26, 31, 58, 0.12);
-  --shadow-lg: 0 8px 32px rgba(26, 31, 58, 0.16);
+  --shadow-sm: 0 2px 8px rgba(44, 44, 44, 0.08);
+  --shadow-md: 0 4px 16px rgba(44, 44, 44, 0.12);
+  --shadow-lg: 0 8px 32px rgba(44, 44, 44, 0.16);
 
   /* Border Radius */
   --radius-sm: 4px;

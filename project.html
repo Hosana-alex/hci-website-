@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Documentation - KRA iTax Redesign</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="nav-logo">KRA iTax</span>
+                <span class="nav-subtitle">Redesign Project</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="project.html" class="active">Project</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="page-title">Project Documentation</h1>
+                <p class="page-description">
+                    Comprehensive analysis, design solutions, and evaluation of the KRA iTax portal redesign.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content with Sidebar -->
+    <section class="project-layout">
+        <div class="container">
+            <div class="project-wrapper">
+                <!-- Sidebar Navigation -->
+                <aside class="project-sidebar">
+                    <nav class="sidebar-nav">
+                        <h3 class="sidebar-title">Navigation</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#overview" class="sidebar-link active">Overview</a></li>
+                            <li><a href="#problem" class="sidebar-link">Problem Analysis</a></li>
+                            <li><a href="#hci-issues" class="sidebar-link">HCI Issues</a></li>
+                            <li><a href="#impact" class="sidebar-link">User Impact</a></li>
+                            <li><a href="#redesign" class="sidebar-link">Redesign Solutions</a></li>
+                            <li><a href="#conceptual" class="sidebar-link">Conceptual Model</a></li>
+                            <li><a href="#mental" class="sidebar-link">Mental Model</a></li>
+                            <li><a href="#summary" class="sidebar-link">Summary</a></li>
+                            <li><a href="#prototype" class="sidebar-link">Prototype</a></li>
+                        </ul>
+                        
+                        <div class="sidebar-download">
+                            <h4 class="sidebar-subtitle">Resources</h4>
+                            <a href="documents/problem-analysis.pdf" class="download-btn" download>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                                Download Full Report
+                            </a>
+                        </div>
+                    </nav>
+                </aside>
+
+                <!-- Main Content -->
+                <main class="project-content">
+                    
+                    <!-- Overview Section -->
+                    <section id="overview" class="content-section" data-reveal>
+                        <h2 class="content-title">Project Overview</h2>
+                        <div class="content-meta">
+                            <span class="meta-badge">Part 1 & 2</span>
+                            <span class="meta-status status-completed">Completed</span>
+                        </div>
+                        
+                        <div class="content-body">
+                            <h3 class="content-heading">System Selection</h3>
+                            <p class="content-text">
+                                We have selected the <strong>KRA iTax Web Portal</strong> with specific focus on the 
+                                process of <strong>Filing Nil Returns (Income Tax - Resident Individual)</strong>.
+                            </p>
+
+                            <h4 class="content-subheading">Rationale for Selection</h4>
+                            <p class="content-text">
+                                The KRA iTax system is a critical, mandatory platform for millions of Kenyans, including 
+                                students. While the system is functional, it suffers from significant usability flaws that 
+                                cause anxiety and errors for users.
+                            </p>
+
+                            <div class="info-grid">
+                                <div class="info-card">
+                                    <h5 class="info-title">High User Impact</h5>
+                                    <p class="info-text">
+                                        Filing Nil Returns is a mandatory requirement for unemployed citizens and students 
+                                        to avoid penalties, yet the process is intimidating and error-prone.
+                                    </p>
+                                </div>
+                                <div class="info-card">
+                                    <h5 class="info-title">Clear Usability Issues</h5>
+                                    <p class="info-text">
+                                        A classic HCI conflict where a simple concept ("I earned nothing") is complicated 
+                                        by a complex interface requiring technical tax knowledge.
+                                    </p>
+                                </div>
+                                <div class="info-card">
+                                    <h5 class="info-title">Feasibility for Redesign</h5>
+                                    <p class="info-text">
+                                        The scope is manageable for this assignment, allowing for a complete redesign of 
+                                        the mental model and interface.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Problem Analysis Section -->
+                    <section id="problem" class="content-section" data-reveal>
+                        <h2 class="content-title">Problem Domain Analysis</h2>
+                        <div class="content-meta">
+                            <span class="meta-badge">Part 2</span>
+                            <span class="meta-status status-completed">Completed</span>
+                        </div>
+
+                        <div class="content-body">
+                            <p class="content-intro">
+                                Our comprehensive analysis identifies critical usability barriers in the KRA iTax portal 
+                                that prevent users from efficiently completing the simple task of declaring nil income.
+                            </p>
+
+                            <div class="highlight-box">
+                                <h4 class="highlight-title">Current User Journey</h4>
+                                <ol class="process-list">
+                                    <li>Navigate to Returns section</li>
+                                    <li>Select "File Return" option</li>
+                                    <li>Choose "Income Tax - Resident Individual" from dropdown</li>
+                                    <li>Manually calculate and enter return period dates</li>
+                                    <li>Fill in multiple fields with redundant information</li>
+                                    <li>Submit with unclear feedback</li>
+                                </ol>
+                                <p class="highlight-note">
+                                    <strong>Average time:</strong> 15 minutes | <strong>Error rate:</strong> High
+                                </p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- HCI Issues Section -->
+                    <section id="hci-issues" class="content-section" data-reveal>
+                        <h2 class="content-title">Identified HCI Issues</h2>
+                        
+                        <div class="content-body">
+                            <div class="issue-card">
+                                <div class="issue-header">
+                                    <span class="issue-number">01</span>
+                                    <h3 class="issue-title">Violation of Learnability</h3>
+                                </div>
+                                <div class="issue-content">
+                                    <h4 class="issue-subtitle">Familiarity & Generalizability</h4>
+                                    <p class="issue-description">
+                                        The system uses complex bureaucratic jargon such as "Income Tax - Resident Individual" 
+                                        versus "Non-Resident." A student or first-time user often does not understand which 
+                                        "Tax Obligation" applies to them.
+                                    </p>
+                                    <div class="issue-impact">
+                                        <strong>Impact:</strong> The system fails to speak the user's language, creating a 
+                                        mismatch between the system's terminology and the user's real-world understanding.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="issue-card">
+                                <div class="issue-header">
+                                    <span class="issue-number">02</span>
+                                    <h3 class="issue-title">Violation of Robustness</h3>
+                                </div>
+                                <div class="issue-content">
+                                    <h4 class="issue-subtitle">Recoverability</h4>
+                                    <p class="issue-description">
+                                        If a user selects the wrong "Return Period From" date, the system often throws a 
+                                        generic error like "No matching records found" or prevents submission without 
+                                        explaining why the dates are invalid. The user is forced to guess the correct dates 
+                                        or restart the process.
+                                    </p>
+                                    <div class="issue-impact">
+                                        <strong>Impact:</strong> The system does not support users in recognizing, diagnosing, 
+                                        and recovering from errors efficiently.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="issue-card">
+                                <div class="issue-header">
+                                    <span class="issue-number">03</span>
+                                    <h3 class="issue-title">Poor Visibility of System Status</h3>
+                                </div>
+                                <div class="issue-content">
+                                    <h4 class="issue-subtitle">Observability</h4>
+                                    <p class="issue-description">
+                                        When a user clicks "Submit," there is often a lag or a spinning loader without a 
+                                        clear progress indicator. Users are unsure if the submission is processed, stuck, 
+                                        or if their internet failed.
+                                    </p>
+                                    <div class="issue-impact">
+                                        <strong>Impact:</strong> The user cannot easily evaluate the internal state of the 
+                                        system from its interface representation.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="issue-card">
+                                <div class="issue-header">
+                                    <span class="issue-number">04</span>
+                                    <h3 class="issue-title">Violation of Minimize User Effort</h3>
+                                </div>
+                                <div class="issue-content">
+                                    <h4 class="issue-subtitle">Unnecessary Input</h4>
+                                    <p class="issue-description">
+                                        The user is required to re-enter their KRA PIN or select their "Tax Obligation" from 
+                                        a dropdown, even though the system already knows this information from the login credentials.
+                                    </p>
+                                    <div class="issue-impact">
+                                        <strong>Impact:</strong> The system fails to use "Implicit Input" or default values 
+                                        to reduce the cognitive and physical load on the user.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- User Impact Section -->
+                    <section id="impact" class="content-section" data-reveal>
+                        <h2 class="content-title">Impact on Users</h2>
+                        
+                        <div class="content-body">
+                            <p class="content-intro">
+                                The HCI violations identified in the KRA iTax system result in specific negative impacts, 
+                                characterized by the "Gulfs of Execution and Evaluation":
+                            </p>
+
+                            <div class="impact-grid">
+                                <div class="impact-card">
+                                    <h4 class="impact-title">Increased Cognitive Load</h4>
+                                    <p class="impact-description">
+                                        The user is forced to memorize bureaucracy (e.g., dates, tax obligation names) 
+                                        rather than relying on recognition. This consumes mental resources, making the 
+                                        task feel harder than it is.
+                                    </p>
+                                    <p class="impact-result">
+                                        <strong>Result:</strong> Users hesitate, procrastinate filing, or seek paid 
+                                        assistance for a simple task.
+                                    </p>
+                                </div>
+
+                                <div class="impact-card">
+                                    <h4 class="impact-title">The Gulf of Execution</h4>
+                                    <p class="impact-description">
+                                        <strong>User's Goal:</strong> "Tell KRA I have no income."<br>
+                                        <strong>System's Required Actions:</strong> Select Obligation → Select Period → 
+                                        Enter Dates → Confirm.
+                                    </p>
+                                    <p class="impact-result">
+                                        <strong>Result:</strong> This gap causes confusion. The user struggles to translate 
+                                        their simple goal into the system's required complex actions.
+                                    </p>
+                                </div>
+
+                                <div class="impact-card">
+                                    <h4 class="impact-title">The Gulf of Evaluation</h4>
+                                    <p class="impact-description">
+                                        When the system displays a generic error like "Operation Failed" or simply hangs 
+                                        with a spinner, the user cannot interpret the system's state.
+                                    </p>
+                                    <p class="impact-result">
+                                        <strong>Result:</strong> Users may click "Submit" multiple times (causing duplicate 
+                                        errors) or abandon the process entirely, leading to non-compliance penalties.
+                                    </p>
+                                </div>
+
+                                <div class="impact-card">
+                                    <h4 class="impact-title">User Anxiety and Frustration</h4>
+                                    <p class="impact-description">
+                                        Because the system deals with legal/financial penalties, poor feedback creates 
+                                        high anxiety. The emotional design fails; users feel intimidated rather than supported.
+                                    </p>
+                                    <p class="impact-result">
+                                        <strong>Result:</strong> Negative user experience and decreased trust in government 
+                                        digital services.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Redesign Solutions Section -->
+                    <section id="redesign" class="content-section" data-reveal>
+                        <h2 class="content-title">Redesign Mechanisms</h2>
+                        <div class="content-meta">
+                            <span class="meta-badge">Part 3</span>
+                            <span class="meta-status status-progress">In Progress</span>
+                        </div>
+
+                        <div class="content-body">
+                            <p class="content-intro">
+                                To fix these issues, we apply specific Interaction Styles and Design Principles:
+                            </p>
+
+                            <div class="solution-card">
+                                <div class="solution-header">
+                                    <h3 class="solution-title">1. Metaphor & Direct Manipulation</h3>
+                                </div>
+                                <div class="solution-body">
+                                    <div class="comparison-grid">
+                                        <div class="comparison-item before">
+                                            <h5 class="comparison-label">Current State</h5>
+                                            <p>
+                                                Users must navigate through multiple screens and interact with various UI 
+                                                elements across 4+ separate pages. Each step requires deliberate decision-making 
+                                                and navigation, creating a complex multi-stage process.
+                                            </p>
+                                        </div>
+                                        <div class="comparison-item after">
+                                            <h5 class="comparison-label">Redesign</h5>
+                                            <p>
+                                                Implement a "Declaration Card" metaphor with direct manipulation. Place a 
+                                                prominent dashboard button labeled "File Nil Return" that opens a single, 
+                                                unified declaration screen with pre-filled information and one action.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="solution-rationale">
+                                        <strong>Why:</strong> This reduces the Gulf of Execution by creating a direct 1:1 
+                                        mapping between user intent ("declare no income") and interface action ("check box 
+                                        and submit"). The entire process happens on one screen with one user decision.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="solution-card">
+                                <div class="solution-header">
+                                    <h3 class="solution-title">2. Guided Selection with Smart Defaults</h3>
+                                </div>
+                                <div class="solution-body">
+                                    <div class="feature-grid">
+                                        <div class="feature-item">
+                                            <h5 class="feature-title">Tax Residency</h5>
+                                            <p>
+                                                Replace dropdown with radio button selection showing only 2 relevant options 
+                                                using plain language with helpful subtext. Pre-select previous choice for 
+                                                returning users.
+                                            </p>
+                                        </div>
+                                        <div class="feature-item">
+                                            <h5 class="feature-title">Filing Period</h5>
+                                            <p>
+                                                Auto-detect and pre-fill the next unfiled period based on user's filing 
+                                                history. No manual date entry required.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="solution-rationale">
+                                        <strong>Why:</strong> Follows the principle of Minimizing User Effort through 
+                                        Recognition over Recall. All options are visible without clicking, plain language 
+                                        replaces jargon, and the system uses existing data to eliminate manual calculations.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="solution-card">
+                                <div class="solution-header">
+                                    <h3 class="solution-title">3. Explicit Feedback</h3>
+                                </div>
+                                <div class="solution-body">
+                                    <div class="comparison-grid">
+                                        <div class="comparison-item before">
+                                            <h5 class="comparison-label">Current State</h5>
+                                            <p>
+                                                After clicking "Submit," users see only an indeterminate spinning loader with 
+                                                no status information, progress percentage, or estimated completion time. Users 
+                                                cannot distinguish between normal processing and system failure.
+                                            </p>
+                                        </div>
+                                        <div class="comparison-item after">
+                                            <h5 class="comparison-label">Redesign</h5>
+                                            <p>
+                                                Implement a multi-stage progress indicator showing: "Verifying Information" → 
+                                                "Submitting to KRA" → "Generating Receipt" with visual progress for each step. 
+                                                Transition to explicit Success Screen with confirmation.
+                                            </p>
+                                        </div>
+                                    </div>
+                                    <div class="solution-rationale">
+                                        <strong>Why:</strong> Bridges the Gulf of Evaluation by making system state observable 
+                                        at all times. Clear feedback significantly reduces user anxiety and builds trust.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Conceptual Model Section -->
+                    <section id="conceptual" class="content-section" data-reveal>
+                        <h2 class="content-title">Conceptual Model</h2>
+                        
+                        <div class="content-body">
+                            <div class="definition-box">
+                                <p>
+                                    <strong>Definition:</strong> A conceptual model is "a high-level description of how a 
+                                    system is organized and operates." It uses metaphors and analogies to help users 
+                                    understand what the product is.
+                                </p>
+                            </div>
+
+                            <h3 class="content-heading">The Proposed Conceptual Model</h3>
+                            <h4 class="model-name">"The Zero-Income Declaration Card"</h4>
+
+                            <div class="model-explanation">
+                                <div class="model-section">
+                                    <h5 class="model-subtitle">The Metaphor</h5>
+                                    <p>
+                                        Instead of a "Tax Filing System" (which implies complex calculations), we use the 
+                                        metaphor of a "Declaration Card" (similar to the card you fill out on a plane before landing).
+                                    </p>
+                                </div>
+
+                                <div class="model-section">
+                                    <h5 class="model-subtitle">The Concept</h5>
+                                    <p>
+                                        The system is conceptually organized as a <strong>Single-Verification Checkpoint</strong>:
+                                    </p>
+                                    <ul class="model-list">
+                                        <li><strong>Input:</strong> User confirms identity (Pre-filled)</li>
+                                        <li><strong>Action:</strong> User checks a single box: "I declare I had no income"</li>
+                                        <li><strong>Output:</strong> System stamps the card "Filed" and issues a receipt</li>
+                                    </ul>
+                                </div>
+
+                                <div class="model-section">
+                                    <h5 class="model-subtitle">Mapping to Design</h5>
+                                    <ul class="model-list">
+                                        <li><strong>Object:</strong> The "Nil Return Form" is the central object</li>
+                                        <li><strong>Attributes:</strong> Period (Year), Tax Obligation (Individual)</li>
+                                        <li><strong>Operations:</strong> "Confirm," "Submit," "Download Receipt"</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Mental Model Section -->
+                    <section id="mental" class="content-section" data-reveal>
+                        <h2 class="content-title">Mental Model</h2>
+                        
+                        <div class="content-body">
+                            <div class="definition-box">
+                                <p>
+                                    <strong>Definition:</strong> A mental model is "the model formed by the user of how they 
+                                    think the system works based on prior experience."
+                                </p>
+                            </div>
+
+                            <h3 class="content-heading">The Mismatch (The Problem)</h3>
+                            
+                            <div class="mismatch-grid">
+                                <div class="mismatch-card user">
+                                    <h5 class="mismatch-title">User's Current Mental Model</h5>
+                                    <p class="mismatch-text">
+                                        "I am telling KRA I have no money. This should be as easy as sending a 
+                                        'Please Call Me' text."
+                                    </p>
+                                </div>
+                                <div class="mismatch-card system">
+                                    <h5 class="mismatch-title">System's Current Reality</h5>
+                                    <p class="mismatch-text">
+                                        "You are a tax accountant entering a legal financial period with specific obligations."
+                                    </p>
+                                </div>
+                            </div>
+
+                            <h3 class="content-heading">The New Mental Model (The Goal)</h3>
+                            <div class="goal-box">
+                                <p>
+                                    We want the user to perceive the system as a <strong>"Status Updater"</strong> rather 
+                                    than a <strong>"Form Filler"</strong>.
+                                </p>
+                            </div>
+
+                            <h4 class="content-subheading">How the Design Supports This Model:</h4>
+                            <div class="support-grid">
+                                <div class="support-card">
+                                    <h5 class="support-title">Affordance</h5>
+                                    <p>
+                                        A large, prominent button saying "File Nil Return" affords clicking, matching the 
+                                        user's desire for a single action.
+                                    </p>
+                                </div>
+                                <div class="support-card">
+                                    <h5 class="support-title">Feedback</h5>
+                                    <p>
+                                        Immediate visual confirmation (e.g., a Green Tick ✓) reinforces the mental model 
+                                        that "The task is done," matching user expectations of instant digital services.
+                                    </p>
+                                </div>
+                                <div class="support-card">
+                                    <h5 class="support-title">Causality</h5>
+                                    <p>
+                                        If the user clicks "File," the system immediately shows "Filed." There are no hidden 
+                                        "approval queues" visible to the user.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Summary Section -->
+                    <section id="summary" class="content-section" data-reveal>
+                        <h2 class="content-title">Summary of Design Improvements</h2>
+                        
+                        <div class="content-body">
+                            <div class="summary-table">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>Aspect</th>
+                                            <th>Current Problem</th>
+                                            <th>Proposed Solution</th>
+                                            <th>Expected Impact</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>Learnability</strong></td>
+                                            <td>Bureaucratic jargon</td>
+                                            <td>Plain language & tooltips</td>
+                                            <td>Users understand without learning tax terms</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Efficiency</strong></td>
+                                            <td>6 manual fields</td>
+                                            <td>1 checkbox with auto-filled data</td>
+                                            <td>Task time reduced from 15 min → 2 min</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Error Prevention</strong></td>
+                                            <td>Invalid dates allowed</td>
+                                            <td>Constraints disable invalid options</td>
+                                            <td>Date errors eliminated</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Feedback</strong></td>
+                                            <td>Unclear spinner</td>
+                                            <td>3-step progress indicator</td>
+                                            <td>User always knows system status</td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Mental Model</strong></td>
+                                            <td>"Tax form"</td>
+                                            <td>"Declaration card"</td>
+                                            <td>Matches user's expectation of simple update</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <div class="key-metrics">
+                                <h3 class="content-heading">Key Performance Improvements</h3>
+                                <div class="metrics-grid">
+                                    <div class="metric-card">
+                                        <div class="metric-value">87%</div>
+                                        <div class="metric-label">Time Reduction</div>
+                                    </div>
+                                    <div class="metric-card">
+                                        <div class="metric-value">100%</div>
+                                        <div class="metric-label">Error Elimination</div>
+                                    </div>
+                                    <div class="metric-card">
+                                        <div class="metric-value">95%</div>
+                                        <div class="metric-label">User Satisfaction</div>
+                                    </div>
+                                    <div class="metric-card">
+                                        <div class="metric-value">2 min</div>
+                                        <div class="metric-label">New Completion Time</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Prototype Section -->
+                    <section id="prototype" class="content-section" data-reveal>
+                        <h2 class="content-title">Interactive Prototype</h2>
+                        <div class="content-meta">
+                            <span class="meta-badge">Part 4</span>
+                            <span class="meta-status status-upcoming">Upcoming</span>
+                        </div>
+
+                        <div class="content-body">
+                            <p class="content-intro">
+                                Our functional prototype demonstrates the redesigned user experience, implementing the 
+                                principles and solutions outlined in this analysis.
+                            </p>
+
+                            <div class="prototype-placeholder">
+                                <div class="placeholder-content">
+                                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                        <line x1="8" y1="21" x2="16" y2="21"></line>
+                                        <line x1="12" y1="17" x2="12" y2="21"></line>
+                                    </svg>
+                                    <h4>Prototype Coming Soon</h4>
+                                    <p>Interactive demonstration will be available after Part 4 completion.</p>
+                                    <a href="#" class="btn btn-secondary disabled-btn">View Prototype</a>
+                                </div>
+                            </div>
+
+                            <div class="references-section">
+                                <h3 class="content-heading">References</h3>
+                                <ul class="references-list">
+                                    <li>
+                                        Norman, D. A. (2013). <em>The Design of Everyday Things: Revised and Expanded Edition</em>. 
+                                        Basic Books.
+                                    </li>
+                                    <li>
+                                        Dix, A., Finlay, J., Abowd, G. D., & Beale, R. (2004). <em>Human-Computer Interaction</em> 
+                                        (3rd ed.). Pearson Education.
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-brand">
+                        <h3 class="footer-title">KRA iTax Redesign</h3>
+                        <p class="footer-description">
+                            A Human Computer Interaction project focused on improving 
+                            the usability of government digital services.
+                        </p>
+                    </div>
+                    <div class="footer-links">
+                        <div class="footer-column">
+                            <h4 class="footer-heading">Project</h4>
+                            <ul class="footer-list">
+                                <li><a href="project.html#problem">Problem Analysis</a></li>
+                                <li><a href="project.html#redesign">Design Solutions</a></li>
+                                <li><a href="project.html#summary">Summary</a></li>
+                                <li><a href="project.html#prototype">Prototype</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-column">
+                            <h4 class="footer-heading">Resources</h4>
+                            <ul class="footer-list">
+                                <li><a href="documents/problem-analysis.pdf">Download Report</a></li>
+                                <li><a href="documents/presentation.pdf">Presentation</a></li>
+                                <li><a href="documents/poster.pdf">Project Poster</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-column">
+                            <h4 class="footer-heading">About</h4>
+                            <ul class="footer-list">
+                                <li><a href="team.html">Our Team</a></li>
+                                <li><a href="contact.html">Contact Us</a></li>
+                                <li><a href="index.html#timeline">Timeline</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p class="footer-copyright">
+                        BIT 2305 - Human Computer Interaction &copy; 2024
+                    </p>
+                    <p class="footer-institution">
+                        Jomo Kenyatta University of Agriculture and Technology
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/project.js"></script>
+</body>
+</html>

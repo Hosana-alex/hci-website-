@@ -1,0 +1,500 @@
+/* ==========================================================================
+   CONTACT.CSS - Contact Page Specific Styles
+   ========================================================================== */
+
+/* ==========================================================================
+   Contact Section
+   ========================================================================== */
+
+.contact-section {
+  padding: var(--space-20) 0;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: var(--space-12);
+  align-items: start;
+}
+
+/* ==========================================================================
+   Contact Information
+   ========================================================================== */
+
+.contact-info {
+  position: sticky;
+  top: 100px;
+  animation: fadeInUp 0.6s ease;
+}
+
+.contact-info-title {
+  font-size: var(--text-3xl);
+  font-weight: 800;
+  color: var(--color-primary-900);
+  margin-bottom: var(--space-4);
+}
+
+.contact-info-description {
+  color: var(--color-gray-600);
+  line-height: 1.7;
+  margin-bottom: var(--space-10);
+  font-size: var(--text-base);
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  margin-bottom: var(--space-10);
+}
+
+.contact-item {
+  display: flex;
+  gap: var(--space-4);
+}
+
+.contact-icon {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    rgba(6, 182, 212, 0.1),
+    rgba(34, 211, 238, 0.05)
+  );
+  border-radius: var(--radius-xl);
+  color: var(--color-accent-600);
+  transition: all var(--transition-base);
+}
+
+.contact-item:hover .contact-icon {
+  background: linear-gradient(
+    135deg,
+    var(--color-accent-600),
+    var(--color-accent-500)
+  );
+  color: var(--color-white);
+  transform: scale(1.1);
+}
+
+.contact-text {
+  flex: 1;
+}
+
+.contact-label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-gray-500);
+  margin-bottom: var(--space-1);
+}
+
+.contact-value {
+  font-size: var(--text-base);
+  color: var(--color-primary-900);
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+.contact-value a {
+  color: var(--color-accent-600);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.contact-value a:hover {
+  color: var(--color-accent-500);
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   Team Quick Links
+   ========================================================================== */
+
+.team-quick-links {
+  padding: var(--space-6);
+  background: linear-gradient(135deg, var(--color-gray-50), var(--color-white));
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+}
+
+.quick-links-title {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-primary-900);
+  margin-bottom: var(--space-5);
+}
+
+.team-members-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.team-member-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-3);
+  background-color: var(--color-white);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-gray-200);
+  transition: all var(--transition-fast);
+}
+
+.team-member-item:hover {
+  border-color: var(--color-accent-300);
+  box-shadow: var(--shadow-sm);
+  transform: translateX(4px);
+}
+
+.member-name {
+  font-weight: 600;
+  color: var(--color-primary-900);
+  font-size: var(--text-sm);
+}
+
+.member-email {
+  font-size: var(--text-xs);
+  color: var(--color-accent-600);
+  transition: color var(--transition-fast);
+}
+
+.member-email:hover {
+  color: var(--color-accent-500);
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   Contact Form
+   ========================================================================== */
+
+.contact-form-wrapper {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-2xl);
+  padding: var(--space-10);
+  box-shadow: var(--shadow-lg);
+  animation: fadeInUp 0.8s ease;
+}
+
+.form-title {
+  font-size: var(--text-3xl);
+  font-weight: 800;
+  color: var(--color-primary-900);
+  margin-bottom: var(--space-3);
+}
+
+.form-description {
+  color: var(--color-gray-600);
+  margin-bottom: var(--space-10);
+  line-height: 1.6;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  position: relative;
+}
+
+.form-label {
+  font-weight: 600;
+  color: var(--color-primary-900);
+  font-size: var(--text-sm);
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  padding: var(--space-4);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--color-primary-900);
+  background-color: var(--color-white);
+  border: 2px solid var(--color-gray-300);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-base);
+  outline: none;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  border-color: var(--color-accent-500);
+  box-shadow: 0 0 0 4px rgba(6, 182, 212, 0.1);
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: var(--color-gray-400);
+}
+
+.form-input:hover,
+.form-select:hover,
+.form-textarea:hover {
+  border-color: var(--color-gray-400);
+}
+
+.form-input.error,
+.form-select.error,
+.form-textarea.error {
+  border-color: var(--color-error);
+  background-color: rgba(239, 68, 68, 0.03);
+}
+
+.form-error {
+  display: none;
+  font-size: var(--text-xs);
+  color: var(--color-error);
+  font-weight: 500;
+  margin-top: var(--space-1);
+}
+
+.form-input.error ~ .form-error,
+.form-select.error ~ .form-error,
+.form-textarea.error ~ .form-error {
+  display: block;
+  animation: fadeInUp 0.3s ease;
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 140px;
+  line-height: 1.6;
+}
+
+.form-select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='12' height='8' viewBox='0 0 12 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right var(--space-4) center;
+  padding-right: var(--space-10);
+}
+
+/* Button Styles */
+.btn-submit {
+  position: relative;
+  width: 100%;
+  margin-top: var(--space-4);
+  font-size: var(--text-base);
+  padding: var(--space-4) var(--space-6);
+  overflow: hidden;
+}
+
+.btn-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.btn-loading {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.btn-submit.loading .btn-text {
+  display: none;
+}
+
+.btn-submit.loading .btn-loading {
+  display: flex;
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Form Success Message */
+.form-success {
+  display: none;
+  padding: var(--space-5);
+  background: linear-gradient(
+    135deg,
+    rgba(16, 185, 129, 0.1),
+    rgba(52, 211, 153, 0.05)
+  );
+  border: 2px solid var(--color-success);
+  border-radius: var(--radius-lg);
+  color: var(--color-success);
+  align-items: start;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+.form-success.show {
+  display: flex;
+  animation: fadeInUp 0.5s ease;
+}
+
+.form-success svg {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+}
+
+.form-success p {
+  flex: 1;
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 0;
+  color: #065f46;
+}
+
+/* ==========================================================================
+   FAQ Section
+   ========================================================================== */
+
+.faq-section {
+  padding: var(--space-20) 0;
+  background: linear-gradient(
+    180deg,
+    var(--color-white) 0%,
+    var(--color-gray-50) 100%
+  );
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: var(--space-8);
+}
+
+.faq-item {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  transition: all var(--transition-base);
+  position: relative;
+}
+
+.faq-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 0;
+  background: linear-gradient(
+    180deg,
+    var(--color-accent-500),
+    var(--color-accent-400)
+  );
+  border-radius: var(--radius-full) 0 0 var(--radius-full);
+  transition: height var(--transition-base);
+}
+
+.faq-item:hover::before {
+  height: 100%;
+}
+
+.faq-item:hover {
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-accent-300);
+  transform: translateY(-4px);
+}
+
+.faq-question {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-primary-900);
+  margin-bottom: var(--space-3);
+  line-height: 1.3;
+}
+
+.faq-answer {
+  color: var(--color-gray-600);
+  line-height: 1.7;
+  font-size: var(--text-sm);
+}
+
+/* ==========================================================================
+   Responsive Design
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-16);
+  }
+
+  .contact-info {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-section {
+    padding: var(--space-12) 0;
+  }
+
+  .contact-form-wrapper {
+    padding: var(--space-6);
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .form-title {
+    font-size: var(--text-2xl);
+  }
+
+  .contact-info-title {
+    font-size: var(--text-2xl);
+  }
+
+  .faq-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .form-title {
+    font-size: var(--text-xl);
+  }
+
+  .contact-info-title {
+    font-size: var(--text-xl);
+  }
+
+  .faq-question {
+    font-size: var(--text-base);
+  }
+}

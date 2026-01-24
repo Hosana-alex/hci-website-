@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Nil Return - KRA iTax Portal</title>
+    <link rel="stylesheet" href="css/kra_styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- KRA Header -->
+    <header class="kra-header">
+        <div class="kra-header-content">
+            <div class="kra-logo">
+                <div class="kra-logo-icon">KRA</div>
+                <div class="kra-logo-text">
+                    <h1>iTax Portal</h1>
+                    <p>Kenya Revenue Authority</p>
+                </div>
+            </div>
+            <div class="kra-user-info">
+                <div class="user-details">
+                    <div class="user-name">John Mwangi</div>
+                    <div class="user-pin">A123456789X</div>
+                </div>
+                <button class="btn-logout" onclick="window.location.href='index.html'">Back to Dashboard</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Declaration Form -->
+    <main class="declaration-container">
+        <form id="nilReturnForm" class="form-card">
+            
+            <!-- Form Header -->
+            <div class="form-header">
+                <div class="form-header-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 11l3 3L22 4"></path>
+                        <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"></path>
+                    </svg>
+                </div>
+                <h2>Nil Return Declaration</h2>
+                <p>Declare that you had no taxable income during the 2024 tax year</p>
+            </div>
+
+            <!-- Form Body -->
+            <div class="form-body">
+                
+                <!-- Taxpayer Information -->
+                <div class="form-section">
+                    <div class="section-header">
+                        <h3>Taxpayer Information</h3>
+                        <span style="font-size: 0.75rem; color: #059669; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Verified</span>
+                    </div>
+                    
+                    <div class="info-display">
+                        <div class="info-item">
+                            <label>Full Name</label>
+                            <div class="value">John Mwangi</div>
+                        </div>
+                        <div class="info-item">
+                            <label>KRA PIN</label>
+                            <div class="value pin">A123456789X</div>
+                        </div>
+                        <div class="info-item">
+                            <label>Email Address</label>
+                            <div class="value">john.mwangi@email.com</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tax Residency -->
+                <div class="form-section">
+                    <div class="section-header">
+                        <h3>Tax Residency</h3>
+                    </div>
+                    
+                    <div class="radio-group" id="residencyGroup">
+                        <label class="radio-option selected">
+                            <input type="radio" name="residency" value="resident" checked>
+                            <div class="radio-content">
+                                <div class="radio-label">Resident Individual</div>
+                                <div class="radio-description">
+                                    You live in Kenya or spend more than 183 days per year in the country
+                                </div>
+                            </div>
+                        </label>
+                        
+                        <label class="radio-option">
+                            <input type="radio" name="residency" value="non-resident">
+                            <div class="radio-content">
+                                <div class="radio-label">Non-Resident Individual</div>
+                                <div class="radio-description">
+                                    You live outside Kenya and spend less than 183 days per year in the country
+                                </div>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div style="margin-top: 1rem; padding: 0.875rem 1rem; background: #f9fafb; border-left: 3px solid #6b7280; border-radius: 0.375rem;">
+                        <p style="margin: 0; font-size: 0.875rem; color: #374151; line-height: 1.5;">
+                            <strong>Note:</strong> Most Kenyan citizens and students select "Resident Individual"
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Filing Period -->
+                <div class="form-section">
+                    <div class="section-header">
+                        <h3>Filing Period</h3>
+                        <span style="font-size: 0.75rem; color: #1e40af; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Auto-Detected</span>
+                    </div>
+                    
+                    <div class="period-display">
+                        <div class="period-label">Tax Year</div>
+                        <div class="period-value">1 January 2024 - 31 December 2024</div>
+                        <div class="period-note">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 11l3 3L22 4"></path>
+                                <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"></path>
+                            </svg>
+                            <span>Next unfiled period based on your filing history</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Declaration -->
+                <div class="form-section">
+                    <div class="section-header">
+                        <h3>Declaration</h3>
+                    </div>
+                    
+                    <div class="declaration-box">
+                        <div class="declaration-checkbox">
+                            <input type="checkbox" id="nilDeclaration" required>
+                            <label for="nilDeclaration">
+                                I declare that I had no taxable income during the period 1 January 2024 to 31 December 2024
+                            </label>
+                        </div>
+                        
+                        <div class="declaration-note">
+                            <strong>What this declaration means:</strong>
+                            <p>By checking this box, you confirm that during the specified period you had:</p>
+                            <ul>
+                                <li>No employment income (salary or wages)</li>
+                                <li>No business or professional income</li>
+                                <li>No rental income</li>
+                                <li>No investment income (dividends, interest)</li>
+                                <li>No other taxable income</li>
+                            </ul>
+                            <p style="margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid #e5e7eb; font-weight: 600; color: #92400e;">
+                                This declaration is made under the Income Tax Act. Providing false information may result in penalties under Kenyan tax law.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Actions -->
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" onclick="window.location.href='index.html'">
+                        Cancel
+                    </button>
+                    <button type="submit" class="btn btn-primary btn-lg" id="submitBtn" disabled>
+                        Submit Declaration
+                    </button>
+                </div>
+            </div>
+        </form>
+
+        <!-- Help Information -->
+        <div style="max-width: 800px; margin: 2rem auto 0; padding: 1.25rem 1.5rem; background: white; border: 1px solid #e5e7eb; border-radius: 0.75rem;">
+            <div style="display: flex; gap: 1rem;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0891b2" stroke-width="2" style="flex-shrink: 0;">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+                <div>
+                    <h4 style="margin: 0 0 0.5rem 0; font-size: 0.9375rem; font-weight: 600; color: #1f2937;">Need Assistance?</h4>
+                    <p style="margin: 0; font-size: 0.875rem; color: #4b5563; line-height: 1.6;">
+                        If you have questions about filing your Nil Return or need help understanding your tax obligations, contact KRA on <strong>020-4999999</strong> or visit your nearest <strong>Huduma Centre</strong>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/prototype.js"></script>
+</body>
+</html>

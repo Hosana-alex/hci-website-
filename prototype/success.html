@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Success - KRA iTax Portal</title>
+    <link rel="stylesheet" href="css/kra_styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- KRA Header -->
+    <header class="kra-header">
+        <div class="kra-header-content">
+            <div class="kra-logo">
+                <div class="kra-logo-icon">KRA</div>
+                <div class="kra-logo-text">
+                    <h1>iTax Portal</h1>
+                    <p>Kenya Revenue Authority</p>
+                </div>
+            </div>
+            <div class="kra-user-info">
+                <div class="user-details">
+                    <div class="user-name">John Mwangi</div>
+                    <div class="user-pin">A123456789X</div>
+                </div>
+                <button class="btn-logout" onclick="window.location.href='index.html'">Back to Dashboard</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Success Screen -->
+    <main class="success-container">
+        <div class="success-card">
+            <!-- Success Header -->
+            <div class="success-header">
+                <div class="success-icon">✓</div>
+                <h2>Nil Return Filed Successfully!</h2>
+                <p>Your declaration has been submitted to the Kenya Revenue Authority</p>
+            </div>
+
+            <!-- Success Body -->
+            <div class="success-body">
+                <!-- Receipt Information -->
+                <div class="receipt-info">
+                    <div class="receipt-row">
+                        <span class="receipt-label">Receipt Number</span>
+                        <span class="receipt-value receipt-number">NIL-2024-A123456789X-20250124</span>
+                    </div>
+                    <div class="receipt-row">
+                        <span class="receipt-label">Filing Date</span>
+                        <span class="receipt-value">Saturday, January 24, 2026 at 2:45 PM</span>
+                    </div>
+                    <div class="receipt-row">
+                        <span class="receipt-label">Tax Year</span>
+                        <span class="receipt-value">January 2024 - December 2024</span>
+                    </div>
+                    <div class="receipt-row">
+                        <span class="receipt-label">Tax Residency</span>
+                        <span class="receipt-value">Resident Individual</span>
+                    </div>
+                    <div class="receipt-row">
+                        <span class="receipt-label">Status</span>
+                        <span class="receipt-value" style="color: #059669;">✓ Accepted & Processed</span>
+                    </div>
+                </div>
+
+                <!-- Success Message -->
+                <div class="success-message">
+                    <p>
+                        <strong>You're all set!</strong> Your Nil Return has been successfully filed with the Kenya Revenue Authority. 
+                        No further action is needed at this time. Keep this receipt for your records.
+                    </p>
+                </div>
+
+                <!-- Actions -->
+                <div class="success-actions">
+                    <button class="btn btn-primary" onclick="downloadReceipt()">
+                        <span>📄</span>
+                        <span>Download Receipt (PDF)</span>
+                    </button>
+                    <button class="btn btn-secondary" onclick="emailReceipt()">
+                        <span>✉️</span>
+                        <span>Email Receipt</span>
+                    </button>
+                </div>
+
+                <!-- Additional Information -->
+                <div style="margin-top: 2rem; padding: 1.5rem; background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 0.75rem;">
+                    <h4 style="margin-bottom: 0.75rem; color: #1f2937; font-size: 0.875rem; font-weight: 600;">📌 Important Information</h4>
+                    <ul style="margin: 0; padding-left: 1.25rem; color: #4b5563; font-size: 0.875rem; line-height: 1.6;">
+                        <li style="margin-bottom: 0.5rem;">Your receipt number can be used to verify this filing on the KRA website</li>
+                        <li style="margin-bottom: 0.5rem;">You will receive a confirmation email at <strong>john.mwangi@email.com</strong> within 24 hours</li>
+                        <li style="margin-bottom: 0.5rem;">If your income status changes, you must file an amended return</li>
+                        <li>For questions or support, contact KRA at 020-4999999 or visit a Huduma Centre</li>
+                    </ul>
+                </div>
+
+                <!-- Back to Dashboard Button -->
+                <div style="margin-top: 2rem; text-align: center;">
+                    <button class="btn btn-primary btn-lg" onclick="window.location.href='index.html'" style="padding: 1rem 2.5rem;">
+                        <span>Return to Dashboard</span>
+                        <span>→</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function downloadReceipt() {
+            alert('Receipt download feature would generate a PDF with your filing details.\n\nReceipt Number: NIL-2024-A123456789X-20250124');
+        }
+
+        function emailReceipt() {
+            alert('Receipt sent to john.mwangi@email.com\n\nYou will receive it within a few minutes.');
+        }
+
+        // Confetti effect (simple celebration animation)
+        window.addEventListener('load', () => {
+            console.log('🎉 Nil Return filed successfully!');
+        });
+    </script>
+</body>
+</html>

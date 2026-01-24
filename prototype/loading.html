@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Processing - KRA iTax Portal</title>
+    <link rel="stylesheet" href="css/kra_styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- KRA Header -->
+    <header class="kra-header">
+        <div class="kra-header-content">
+            <div class="kra-logo">
+                <div class="kra-logo-icon">KRA</div>
+                <div class="kra-logo-text">
+                    <h1>iTax Portal</h1>
+                    <p>Kenya Revenue Authority</p>
+                </div>
+            </div>
+            <div class="kra-user-info">
+                <div class="user-details">
+                    <div class="user-name">John Mwangi</div>
+                    <div class="user-pin">A123456789X</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Loading Screen -->
+    <main class="loading-container">
+        <div class="loading-card">
+            <div class="loading-icon">⏳</div>
+            <h2>Processing Your Declaration</h2>
+            <p>Please wait while we submit your Nil Return to the KRA system</p>
+
+            <!-- Progress Steps -->
+            <div class="progress-steps">
+                <div class="progress-step completed" id="step1">
+                    <div class="step-icon">✓</div>
+                    <div class="step-content">
+                        <div class="step-title">Step 1: Verifying Information</div>
+                        <div class="step-description">Checking your details and declaration</div>
+                    </div>
+                </div>
+
+                <div class="progress-step active" id="step2">
+                    <div class="step-icon">⟳</div>
+                    <div class="step-content">
+                        <div class="step-title">Step 2: Submitting to KRA</div>
+                        <div class="step-description">Sending your Nil Return to the tax authority</div>
+                    </div>
+                </div>
+
+                <div class="progress-step" id="step3">
+                    <div class="step-icon">3</div>
+                    <div class="step-content">
+                        <div class="step-title">Step 3: Generating Receipt</div>
+                        <div class="step-description">Creating your confirmation document</div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 2rem; padding: 1rem; background: #dbeafe; border-radius: 0.75rem; font-size: 0.875rem; color: #1f2937;">
+                <strong>💡 Please don't close this window</strong><br>
+                This process usually takes 10-15 seconds
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Simulate processing steps
+        setTimeout(() => {
+            // Step 2 completes
+            const step2 = document.getElementById('step2');
+            step2.classList.remove('active');
+            step2.classList.add('completed');
+            step2.querySelector('.step-icon').textContent = '✓';
+
+            // Step 3 starts
+            const step3 = document.getElementById('step3');
+            step3.classList.add('active');
+            step3.querySelector('.step-icon').textContent = '⟳';
+        }, 2000);
+
+        setTimeout(() => {
+            // Step 3 completes
+            const step3 = document.getElementById('step3');
+            step3.classList.remove('active');
+            step3.classList.add('completed');
+            step3.querySelector('.step-icon').textContent = '✓';
+
+            // Redirect to success page
+            setTimeout(() => {
+                window.location.href = 'success.html';
+            }, 1000);
+        }, 4000);
+    </script>
+</body>
+</html>

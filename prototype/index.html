@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - KRA iTax Portal</title>
+    <link rel="stylesheet" href="css/kra_styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- KRA Header -->
+    <header class="kra-header">
+        <div class="kra-header-content">
+            <div class="kra-logo">
+                <div class="kra-logo-icon">KRA</div>
+                <div class="kra-logo-text">
+                    <h1>iTax Portal</h1>
+                    <p>Kenya Revenue Authority</p>
+                </div>
+            </div>
+            <div class="kra-user-info">
+                <div class="user-details">
+                    <div class="user-name">John Mwangi</div>
+                    <div class="user-pin">A123456789X</div>
+                </div>
+                <button class="btn-logout">Logout</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Dashboard Content -->
+    <main class="dashboard">
+        <div class="container">
+            
+            <!-- Welcome Section -->
+            <section style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.875rem; margin-bottom: 0.5rem; color: #1f2937;">Welcome back, John</h2>
+                <p style="color: #6b7280; font-size: 1rem;">Manage your tax obligations, file returns, and stay compliant with KRA requirements.</p>
+            </section>
+
+            <!-- Alert/Notification Banner -->
+            <div style="margin-bottom: 2rem; padding: 1.25rem; background: linear-gradient(135deg, #fef3c7 0%, #fff 100%); border-left: 4px solid #f59e0b; border-radius: 0.75rem; display: flex; gap: 1rem; align-items: start;">
+                <div style="font-size: 1.5rem;">⚠️</div>
+                <div style="flex: 1;">
+                    <h4 style="margin: 0 0 0.25rem 0; color: #92400e; font-size: 0.875rem; font-weight: 600;">ACTION REQUIRED</h4>
+                    <p style="margin: 0; color: #78350f; font-size: 0.875rem;">Your 2024 annual return is due by <strong>June 30, 2025</strong>. File a Nil Return if you had no taxable income.</p>
+                </div>
+            </div>
+
+            <!-- Quick Stats Grid -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-bottom: 2.5rem;">
+                <div style="background: white; border: 1px solid #e5e7eb; border-radius: 1rem; padding: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                    <div style="font-size: 0.75rem; color: #6b7280; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Tax Compliance Status</div>
+                    <div style="font-size: 1.5rem; font-weight: 700; color: #059669; margin-bottom: 0.25rem;">✓ Compliant</div>
+                    <div style="font-size: 0.875rem; color: #6b7280;">All returns filed</div>
+                </div>
+                
+                <div style="background: white; border: 1px solid #e5e7eb; border-radius: 1rem; padding: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                    <div style="font-size: 0.75rem; color: #6b7280; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Returns Filed (2024)</div>
+                    <div style="font-size: 1.5rem; font-weight: 700; color: #003d82; margin-bottom: 0.25rem;">1</div>
+                    <div style="font-size: 0.875rem; color: #6b7280;">Nil Return</div>
+                </div>
+                
+                <div style="background: white; border: 1px solid #e5e7eb; border-radius: 1rem; padding: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                    <div style="font-size: 0.75rem; color: #6b7280; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Tax Liability</div>
+                    <div style="font-size: 1.5rem; font-weight: 700; color: #1f2937; margin-bottom: 0.25rem;">KES 0.00</div>
+                    <div style="font-size: 0.875rem; color: #6b7280;">No outstanding balance</div>
+                </div>
+                
+                <div style="background: white; border: 1px solid #e5e7eb; border-radius: 1rem; padding: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                    <div style="font-size: 0.75rem; color: #6b7280; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">Next Deadline</div>
+                    <div style="font-size: 1.5rem; font-weight: 700; color: #dc2626; margin-bottom: 0.25rem;">Jun 30</div>
+                    <div style="font-size: 0.875rem; color: #6b7280;">2025 Annual Return</div>
+                </div>
+            </div>
+
+            <!-- Main Dashboard Grid -->
+            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; margin-bottom: 2rem;">
+                
+                <!-- Left Column - Quick Actions -->
+                <div>
+                    <h3 style="font-size: 1.25rem; margin-bottom: 1.5rem; color: #1f2937; font-weight: 700;">Quick Actions</h3>
+                    
+                    <!-- Quick Action Cards Grid -->
+                    <div style="display: grid; gap: 1.5rem; margin-bottom: 2rem;">
+                        
+                        <!-- File Nil Return - Primary Action -->
+                        <a href="declaration.html" style="text-decoration: none; background: linear-gradient(135deg, #0891b2 0%, #0e7490 100%); border-radius: 1.25rem; padding: 2rem; color: white; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); transition: transform 0.2s; display: block;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform='translateY(0)'">
+                            <div style="display: flex; align-items: start; gap: 1.5rem;">
+                                <div style="width: 60px; height: 60px; background: rgba(255,255,255,0.2); border-radius: 1rem; display: flex; align-items: center; justify-content: center; font-size: 2rem; flex-shrink: 0;">📋</div>
+                                <div style="flex: 1;">
+                                    <h4 style="margin: 0 0 0.5rem 0; font-size: 1.25rem; color: white;">File Nil Return</h4>
+                                    <p style="margin: 0 0 1rem 0; color: rgba(255,255,255,0.9); font-size: 0.875rem; line-height: 1.5;">Declare that you had no taxable income for the 2024 tax year. Takes less than 2 minutes.</p>
+                                    <div style="display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(255,255,255,0.2); padding: 0.5rem 1rem; border-radius: 0.5rem; font-weight: 600; font-size: 0.875rem;">
+                                        Start Filing <span>→</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+
+                        <!-- Other Actions Grid -->
+                        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;">
+                            
+                            <div style="background: white; border: 1px solid #e5e7eb; border-radius: 1rem; padding: 1.5rem; cursor: not-allowed; opacity: 0.6;">
+                                <div style="font-size: 1.75rem; margin-bottom: 0.75rem;">💰</div>
+                                <h5 style="margin: 0 0 0.5rem 0; font-size: 1rem; font-weight: 600; color: #1f2937;">Pay Taxes</h5>
+                                <p style="margin: 0; font-size: 0.875rem; color: #6b7280;">Make tax payments online</p>
+                            </div>
+
+                            <div style="background: white; border: 1px solid #e5e7eb; border-radius: 1rem; padding: 1.5rem; cursor: not-allowed; opacity: 0.6;">
+                                <div style="font-size: 1.75rem; margin-bottom: 0.75rem;">📊</div>
+                                <h5 style="margin: 0 0 0.5rem 0; font-size: 1rem; font-weight: 600; color: #1f2937;">Tax Statement</h5>
+                                <p style="margin: 0; font-size: 0.875rem; color: #6b7280;">View your tax account statement</p>
+                            </div>
+
+                            <div style="background: white; border: 1px solid #e5e7eb; border-radius: 1rem; padding: 1.5rem; cursor: not-allowed; opacity: 0.6;">
+                                <div style="font-size: 1.75rem; margin-bottom: 0.75rem;">📄</div>
+                                <h5 style="margin: 0 0 0.5rem 0; font-size: 1rem; font-weight: 600; color: #1f2937;">PIN Certificate</h5>
+                                <p style="margin: 0; font-size: 0.875rem; color: #6b7280;">Download your PIN certificate</p>
+                            </div>
+
+                            <div style="background: white; border: 1px solid #e5e7eb; border-radius: 1rem; padding: 1.5rem; cursor: not-allowed; opacity: 0.6;">
+                                <div style="font-size: 1.75rem; margin-bottom: 0.75rem;">🔔</div>
+                                <h5 style="margin: 0 0 0.5rem 0; font-size: 1rem; font-weight: 600; color: #1f2937;">Notices</h5>
+                                <p style="margin: 0; font-size: 0.875rem; color: #6b7280;">View KRA notices and alerts</p>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Filing History -->
+                    <section class="filing-history">
+                        <h3>📜 Filing History</h3>
+                        <div class="history-item">
+                            <div>
+                                <div class="history-period">2023 Annual Return (Nil)</div>
+                                <div class="history-date">Filed on: 15 February 2024</div>
+                            </div>
+                            <span class="badge badge-success">Completed</span>
+                        </div>
+                        <div class="history-item">
+                            <div>
+                                <div class="history-period">2022 Annual Return (Nil)</div>
+                                <div class="history-date">Filed on: 20 February 2023</div>
+                            </div>
+                            <span class="badge badge-success">Completed</span>
+                        </div>
+                        <div class="history-item">
+                            <div>
+                                <div class="history-period">2021 Annual Return (Nil)</div>
+                                <div class="history-date">Filed on: 18 March 2022</div>
+                            </div>
+                            <span class="badge badge-success">Completed</span>
+                        </div>
+                        <button style="margin-top: 1rem; width: 100%; padding: 0.75rem; background: transparent; border: 1px solid #d1d5db; border-radius: 0.5rem; color: #4b5563; font-weight: 500; cursor: pointer; font-size: 0.875rem;" onmouseover="this.style.background='#f9fafb'" onmouseout="this.style.background='transparent'">
+                            View All History →
+                        </button>
+                    </section>
+                </div>
+
+                <!-- Right Column - Info & Support -->
+                <div>
+                    <h3 style="font-size: 1.25rem; margin-bottom: 1.5rem; color: #1f2937; font-weight: 700;">Information & Support</h3>
+                    
+                    <!-- Tax Calendar -->
+                    <div style="background: white; border: 1px solid #e5e7eb; border-radius: 1rem; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                        <h4 style="margin: 0 0 1rem 0; font-size: 1rem; font-weight: 600; color: #1f2937; display: flex; align-items: center; gap: 0.5rem;">
+                            📅 Tax Calendar 2025
+                        </h4>
+                        <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                            <div style="padding: 0.75rem; background: #fef3c7; border-left: 3px solid #f59e0b; border-radius: 0.5rem;">
+                                <div style="font-weight: 600; color: #92400e; font-size: 0.875rem;">Jun 30, 2025</div>
+                                <div style="color: #78350f; font-size: 0.75rem;">Individual Income Tax Returns</div>
+                            </div>
+                            <div style="padding: 0.75rem; background: #f3f4f6; border-left: 3px solid #9ca3af; border-radius: 0.5rem;">
+                                <div style="font-weight: 600; color: #374151; font-size: 0.875rem;">Sep 30, 2025</div>
+                                <div style="color: #4b5563; font-size: 0.75rem;">Quarterly Returns</div>
+                            </div>
+                            <div style="padding: 0.75rem; background: #f3f4f6; border-left: 3px solid #9ca3af; border-radius: 0.5rem;">
+                                <div style="font-weight: 600; color: #374151; font-size: 0.875rem;">Dec 31, 2025</div>
+                                <div style="color: #4b5563; font-size: 0.75rem;">Annual Compliance Review</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Help & Resources -->
+                    <div style="background: white; border: 1px solid #e5e7eb; border-radius: 1rem; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                        <h4 style="margin: 0 0 1rem 0; font-size: 1rem; font-weight: 600; color: #1f2937;">💬 Need Help?</h4>
+                        <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                            <a href="#" style="display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f9fafb; border-radius: 0.5rem; text-decoration: none; color: #1f2937; font-size: 0.875rem; transition: background 0.2s;" onmouseover="this.style.background='#f3f4f6'" onmouseout="this.style.background='#f9fafb'">
+                                <span>📞</span>
+                                <div>
+                                    <div style="font-weight: 600;">Call Center</div>
+                                    <div style="color: #6b7280; font-size: 0.75rem;">020-4999999</div>
+                                </div>
+                            </a>
+                            <a href="#" style="display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f9fafb; border-radius: 0.5rem; text-decoration: none; color: #1f2937; font-size: 0.875rem; transition: background 0.2s;" onmouseover="this.style.background='#f3f4f6'" onmouseout="this.style.background='#f9fafb'">
+                                <span>💬</span>
+                                <div>
+                                    <div style="font-weight: 600;">Live Chat</div>
+                                    <div style="color: #6b7280; font-size: 0.75rem;">Available 8AM - 5PM</div>
+                                </div>
+                            </a>
+                            <a href="#" style="display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem; background: #f9fafb; border-radius: 0.5rem; text-decoration: none; color: #1f2937; font-size: 0.875rem; transition: background 0.2s;" onmouseover="this.style.background='#f3f4f6'" onmouseout="this.style.background='#f9fafb'">
+                                <span>📍</span>
+                                <div>
+                                    <div style="font-weight: 600;">Huduma Centre</div>
+                                    <div style="color: #6b7280; font-size: 0.75rem;">Find nearest location</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div style="background: linear-gradient(135deg, #dbeafe 0%, #fff 100%); border: 1px solid #3b82f6; border-radius: 1rem; padding: 1.5rem;">
+                        <h4 style="margin: 0 0 1rem 0; font-size: 1rem; font-weight: 600; color: #1f2937;">🔗 Quick Links</h4>
+                        <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.875rem;">
+                            <a href="#" style="color: #1e40af; text-decoration: none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">→ Tax Rates & Bands</a>
+                            <a href="#" style="color: #1e40af; text-decoration: none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">→ Filing Guidelines</a>
+                            <a href="#" style="color: #1e40af; text-decoration: none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">→ Tax Calculators</a>
+                            <a href="#" style="color: #1e40af; text-decoration: none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">→ FAQs</a>
+                            <a href="#" style="color: #1e40af; text-decoration: none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">→ Taxpayer Education</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="js/prototype.js"></script>
+</body>
+</html>

@@ -1064,3 +1064,100 @@
     font-size: 2.5rem;
   }
 }
+/* ==========================================================================
+   Design Mockups Section
+   ========================================================================== */
+
+/* ==========================================================================
+   Design Mockups Section - Full Width Layout
+   ========================================================================== */
+
+.mockup-item {
+  margin-bottom: var(--space-12);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: all var(--transition-base);
+}
+
+.mockup-item:hover {
+  box-shadow: var(--shadow-xl);
+  border-color: var(--color-accent-300);
+  transform: translateY(-2px);
+}
+
+.mockup-image-container {
+  width: 100%;
+  background: linear-gradient(135deg, var(--color-gray-50), var(--color-white));
+  padding: var(--space-8);
+  border-bottom: 1px solid var(--color-gray-200);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mockup-image-container img {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-base);
+}
+
+.mockup-item:hover .mockup-image-container img {
+  transform: scale(1.02);
+}
+
+.mockup-info {
+  padding: var(--space-6) var(--space-8);
+}
+
+.mockup-title {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-primary-900);
+  margin-bottom: var(--space-3);
+}
+
+.mockup-description {
+  font-size: var(--text-base);
+  color: var(--color-gray-600);
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Iteration Highlights */
+.iteration-highlights {
+  margin-top: var(--space-16);
+  padding-top: var(--space-10);
+  border-top: 2px solid var(--color-gray-200);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .mockup-image-container {
+    padding: var(--space-4);
+  }
+
+  .mockup-info {
+    padding: var(--space-5) var(--space-6);
+  }
+
+  .mockup-title {
+    font-size: var(--text-lg);
+  }
+
+  .mockup-description {
+    font-size: var(--text-sm);
+  }
+}
+
+/* Iteration Highlights */
+.iteration-highlights {
+  margin-top: var(--space-12);
+  padding-top: var(--space-8);
+  border-top: 2px solid var(--color-gray-200);
+}

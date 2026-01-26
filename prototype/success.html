@@ -14,7 +14,10 @@
     <header class="kra-header">
         <div class="kra-header-content">
             <div class="kra-logo">
-                <div class="kra-logo-icon">KRA</div>
+                <div class="kra-logo-placeholder">
+                    <!-- Logo Image Placeholder - Replace with actual KRA logo image -->
+                    <img src="kra_logo.png" alt="KRA Logo" style="width: 100%; height: 100%; object-fit: contain;" onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'background: white; width: 100%; height: 100%; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.25rem; color: #008C51; border: 2px solid rgba(255,255,255,0.3);\'>KRA</div>';">
+                </div>
                 <div class="kra-logo-text">
                     <h1>iTax Portal</h1>
                     <p>Kenya Revenue Authority</p>
@@ -46,11 +49,11 @@
                 <div class="receipt-info">
                     <div class="receipt-row">
                         <span class="receipt-label">Receipt Number</span>
-                        <span class="receipt-value receipt-number">NIL-2024-A123456789X-20250124</span>
+                        <span class="receipt-value receipt-number">NIL-2024-A123456789X-20250125</span>
                     </div>
                     <div class="receipt-row">
                         <span class="receipt-label">Filing Date</span>
-                        <span class="receipt-value">Saturday, January 24, 2026 at 2:45 PM</span>
+                        <span class="receipt-value">Saturday, January 25, 2026 at 2:45 PM</span>
                     </div>
                     <div class="receipt-row">
                         <span class="receipt-label">Tax Year</span>
@@ -62,7 +65,7 @@
                     </div>
                     <div class="receipt-row">
                         <span class="receipt-label">Status</span>
-                        <span class="receipt-value" style="color: #059669;">✓ Accepted & Processed</span>
+                        <span class="receipt-value" style="color: #008C51;">✓ Accepted & Processed</span>
                     </div>
                 </div>
 
@@ -88,7 +91,7 @@
 
                 <!-- Additional Information -->
                 <div style="margin-top: 2rem; padding: 1.5rem; background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 0.75rem;">
-                    <h4 style="margin-bottom: 0.75rem; color: #1f2937; font-size: 0.875rem; font-weight: 600;">📌 Important Information</h4>
+                    <h4 style="margin-bottom: 0.75rem; color: #000000; font-size: 0.875rem; font-weight: 600;">📌 Important Information</h4>
                     <ul style="margin: 0; padding-left: 1.25rem; color: #4b5563; font-size: 0.875rem; line-height: 1.6;">
                         <li style="margin-bottom: 0.5rem;">Your receipt number can be used to verify this filing on the KRA website</li>
                         <li style="margin-bottom: 0.5rem;">You will receive a confirmation email at <strong>john.mwangi@email.com</strong> within 24 hours</li>
@@ -99,7 +102,7 @@
 
                 <!-- Back to Dashboard Button -->
                 <div style="margin-top: 2rem; text-align: center;">
-                    <button class="btn btn-primary btn-lg" onclick="window.location.href='index.html'" style="padding: 1rem 2.5rem;">
+                    <button class="btn btn-primary btn-lg" onclick="window.location.href='index_updated.html'" style="padding: 1rem 2.5rem;">
                         <span>Return to Dashboard</span>
                         <span>→</span>
                     </button>
@@ -110,7 +113,7 @@
 
     <script>
         function downloadReceipt() {
-            alert('Receipt download feature would generate a PDF with your filing details.\n\nReceipt Number: NIL-2024-A123456789X-20250124');
+            alert('Receipt download feature would generate a PDF with your filing details.\n\nReceipt Number: NIL-2024-A123456789X-20250125');
         }
 
         function emailReceipt() {

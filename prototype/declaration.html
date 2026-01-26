@@ -14,7 +14,10 @@
     <header class="kra-header">
         <div class="kra-header-content">
             <div class="kra-logo">
-                <div class="kra-logo-icon">KRA</div>
+                <div class="kra-logo-placeholder">
+                    <!-- Logo Image Placeholder - Replace with actual KRA logo image -->
+                    <img src="kra_logo.png" alt="KRA Logo" style="width: 100%; height: 100%; object-fit: contain;" onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'background: white; width: 100%; height: 100%; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.25rem; color: #008C51; border: 2px solid rgba(255,255,255,0.3);\'>KRA</div>';">
+                </div>
                 <div class="kra-logo-text">
                     <h1>iTax Portal</h1>
                     <p>Kenya Revenue Authority</p>
@@ -53,7 +56,7 @@
                 <div class="form-section">
                     <div class="section-header">
                         <h3>Taxpayer Information</h3>
-                        <span style="font-size: 0.75rem; color: #059669; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Verified</span>
+                        <span style="font-size: 0.75rem; color: #008C51; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Verified</span>
                     </div>
                     
                     <div class="info-display">
@@ -100,7 +103,7 @@
                         </label>
                     </div>
 
-                    <div style="margin-top: 1rem; padding: 0.875rem 1rem; background: #f9fafb; border-left: 3px solid #6b7280; border-radius: 0.375rem;">
+                    <div style="margin-top: 1rem; padding: 0.875rem 1rem; background: #f9fafb; border-left: 3px solid #4b5563; border-radius: 0.375rem;">
                         <p style="margin: 0; font-size: 0.875rem; color: #374151; line-height: 1.5;">
                             <strong>Note:</strong> Most Kenyan citizens and students select "Resident Individual"
                         </p>
@@ -111,7 +114,7 @@
                 <div class="form-section">
                     <div class="section-header">
                         <h3>Filing Period</h3>
-                        <span style="font-size: 0.75rem; color: #1e40af; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Auto-Detected</span>
+                        <span style="font-size: 0.75rem; color: #008C51; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Auto-Detected</span>
                     </div>
                     
                     <div class="period-display">
@@ -151,7 +154,7 @@
                                 <li>No investment income (dividends, interest)</li>
                                 <li>No other taxable income</li>
                             </ul>
-                            <p style="margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid #e5e7eb; font-weight: 600; color: #92400e;">
+                            <p style="margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid #fbbf24; font-weight: 600; color: #92400e;">
                                 This declaration is made under the Income Tax Act. Providing false information may result in penalties under Kenyan tax law.
                             </p>
                         </div>
@@ -160,7 +163,7 @@
 
                 <!-- Form Actions -->
                 <div class="form-actions">
-                    <button type="button" class="btn btn-secondary" onclick="window.location.href='index.html'">
+                    <button type="button" class="btn btn-secondary" onclick="window.location.href='index_updated.html'">
                         Cancel
                     </button>
                     <button type="submit" class="btn btn-primary btn-lg" id="submitBtn" disabled>
@@ -171,15 +174,15 @@
         </form>
 
         <!-- Help Information -->
-        <div style="max-width: 800px; margin: 2rem auto 0; padding: 1.25rem 1.5rem; background: white; border: 1px solid #e5e7eb; border-radius: 0.75rem;">
+        <div style="max-width: 900px; margin: 2rem auto 0; padding: 1.25rem 1.5rem; background: white; border: 1px solid #e5e7eb; border-radius: 0.75rem;">
             <div style="display: flex; gap: 1rem;">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0891b2" stroke-width="2" style="flex-shrink: 0;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#008C51" stroke-width="2" style="flex-shrink: 0;">
                     <circle cx="12" cy="12" r="10"></circle>
                     <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
                     <line x1="12" y1="17" x2="12.01" y2="17"></line>
                 </svg>
                 <div>
-                    <h4 style="margin: 0 0 0.5rem 0; font-size: 0.9375rem; font-weight: 600; color: #1f2937;">Need Assistance?</h4>
+                    <h4 style="margin: 0 0 0.5rem 0; font-size: 0.9375rem; font-weight: 600; color: #000000;">Need Assistance?</h4>
                     <p style="margin: 0; font-size: 0.875rem; color: #4b5563; line-height: 1.6;">
                         If you have questions about filing your Nil Return or need help understanding your tax obligations, contact KRA on <strong>020-4999999</strong> or visit your nearest <strong>Huduma Centre</strong>.
                     </p>
@@ -188,6 +191,32 @@
         </div>
     </main>
 
-    <script src="js/prototype.js"></script>
+    <script>
+        const form = document.getElementById('nilReturnForm');
+        const checkbox = document.getElementById('nilDeclaration');
+        const submitBtn = document.getElementById('submitBtn');
+
+        // Radio button selection
+        document.querySelectorAll('.radio-option').forEach(option => {
+            option.addEventListener('click', function() {
+                document.querySelectorAll('.radio-option').forEach(opt => opt.classList.remove('selected'));
+                this.classList.add('selected');
+                this.querySelector('input[type="radio"]').checked = true;
+            });
+        });
+
+        // Enable submit button when checkbox is checked
+        checkbox.addEventListener('change', function() {
+            submitBtn.disabled = !this.checked;
+        });
+
+        // Form submission
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            if (checkbox.checked) {
+                window.location.href = 'loading_updated.html';
+            }
+        });
+    </script>
 </body>
 </html>

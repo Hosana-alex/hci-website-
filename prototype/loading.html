@@ -14,7 +14,10 @@
     <header class="kra-header">
         <div class="kra-header-content">
             <div class="kra-logo">
-                <div class="kra-logo-icon">KRA</div>
+                <div class="kra-logo-placeholder">
+                    <!-- Logo Image Placeholder - Replace with actual KRA logo image -->
+                    <img src="kra_logo.png" alt="KRA Logo" style="width: 100%; height: 100%; object-fit: contain;" onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'background: white; width: 100%; height: 100%; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.25rem; color: #008C51; border: 2px solid rgba(255,255,255,0.3);\'>KRA</div>';">
+                </div>
                 <div class="kra-logo-text">
                     <h1>iTax Portal</h1>
                     <p>Kenya Revenue Authority</p>
@@ -94,7 +97,7 @@
 
             // Redirect to success page
             setTimeout(() => {
-                window.location.href = 'success.html';
+                window.location.href = 'success_updated.html';
             }, 1000);
         }, 4000);
     </script>
